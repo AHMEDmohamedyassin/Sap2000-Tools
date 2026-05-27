@@ -1,0 +1,9 @@
+& "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" `
+/target:library `
+/out:build/UnBracedLengthOverwrites.dll `
+/platform:x64 `
+/reference:"C:\Program Files\Computers and Structures\SAP2000 25\SAP2000v1.dll" `
+/reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\netstandard.dll" `
+/reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll" `
+/reference:"C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Microsoft.VisualBasic.dll" `
+ UnBracedLengthOverwrites.cs
